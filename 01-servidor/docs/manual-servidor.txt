@@ -1,0 +1,1 @@
+Reiniciar a loja somente depois das 22h.
